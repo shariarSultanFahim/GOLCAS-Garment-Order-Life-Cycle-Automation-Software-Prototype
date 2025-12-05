@@ -1,0 +1,5 @@
+{
+  "name": "GOLCAS Prototype",
+  "description": "Garment Order Life Cycle Automation Software - A prototype tracking system for garment production workflows, simulating a Next.js/Prisma architecture in a React SPA.",
+  "requestFramePermissions": []
+}
